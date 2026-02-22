@@ -1,0 +1,93 @@
+{
+  "kind": "build_request",
+  "title": "Build car ride tracker with editable heading and reset functionality",
+  "projectName": "Car Ride Tracker",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Display a live counter showing the number of seconds elapsed since the last car ride",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "user-message-1"
+        ],
+        "quotes": [
+          "clearly shows the amount of seconds since you last went on a car ride"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Counter displays seconds in a clear, readable format",
+        "Counter updates in real-time (every second)",
+        "Counter persists across page refreshes",
+        "Counter shows accurate elapsed time from the last recorded timestamp"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement an editable heading that users can customize",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "user-message-1"
+        ],
+        "quotes": [
+          "make the heading editable"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Heading is editable inline or through a clear interaction",
+        "Custom heading text persists across sessions",
+        "Heading supports reasonable text length (at least 50 characters)",
+        "Default heading text is provided on first load"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add a log button that resets the timer to zero seconds",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "user-message-1"
+        ],
+        "quotes": [
+          "there's a log button that resets the timer"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Button is clearly labeled and prominently displayed",
+        "Clicking the button resets the timer to 0 seconds",
+        "Reset timestamp is persisted to backend storage",
+        "Counter immediately begins counting from zero after reset"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Design a creative, coherent visual theme with distinctive colors, typography, and layout that reflects a modern car tracking aesthetic",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "user-message-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Visual design uses a cohesive color palette (avoid generic blue/purple)",
+        "Typography choices enhance readability and match the app's purpose",
+        "Layout presents the timer, heading, and button in a clear, aesthetically pleasing arrangement",
+        "Design feels polished and intentional throughout the interface"
+      ]
+    }
+  ],
+  "constraints": [],
+  "nonGoals": [
+    "Multiple timers or tracking different vehicles",
+    "Historical logs or analytics of past rides",
+    "Location tracking or GPS integration",
+    "User authentication or multi-user support",
+    "Mobile-specific features or native app capabilities"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

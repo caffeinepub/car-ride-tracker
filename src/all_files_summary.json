@@ -1,0 +1,16 @@
+{
+  "backend/main.mo": "Motoko actor that stores and manages a customizable heading and tracks the timestamp of the last car ride, providing queries for elapsed time in seconds and mutations for logging rides and editing the heading.",
+  "feature_evidence.json": "Feature evidence report documenting four implemented features: live elapsed time counter, editable heading, log button for timer reset, and automotive-themed visual design with associated files and test IDs.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of five frontend files describing the main app component, editable heading component, React Query hooks, global CSS with OKLCH color system, and Tailwind configuration.",
+  "frontend/index.css": "Tailwind CSS configuration with custom CSS variables defining an automotive-inspired color palette using OKLCH color space for both light and dark modes, including primary, secondary, accent, and chart colors.",
+  "frontend/index.html": "HTML entry point for the Car Ride Tracker application that loads the React app from main.tsx into a root div element.",
+  "frontend/src/App.tsx": "Main React component that renders the car ride tracker UI with a live-updating seconds counter, editable heading component, log button with toast notifications, and formatted time display supporting days/hours/minutes/seconds.",
+  "frontend/src/components/EditableHeading.tsx": "React component providing inline editing functionality for the heading text with save/cancel buttons, keyboard shortcuts (Enter to save, Escape to cancel), validation, and toast notifications for success/error states.",
+  "frontend/src/hooks/useActor.ts": "Custom React hook that manages the backend actor instance using React Query, creating authenticated or anonymous actors based on Internet Identity state and invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication, managing AuthClient creation, login/logout flows, identity state, and login status with configurable options for idle handling and identity provider.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for fetching heading and elapsed time data from the backend actor, plus mutations for editing the heading and logging rides with automatic query invalidation on success.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining an automotive-inspired color palette (steel gray, charcoal, vibrant orange) for both light and dark modes, including sidebar, chart, and UI component colors.",
+  "frontend/src/main.tsx": "Application entry point that sets up React root with QueryClient for data fetching and InternetIdentityProvider for authentication, then renders the main App component.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the default theme with custom fonts (Inter, JetBrains Mono), OKLCH color system mapped to CSS variables, custom border radius values, shadows, and animations including accordion and fade effects.",
+  "project_state.json": "Project metadata tracking the Car Ride Tracker app's features including a live seconds counter, editable heading, log/reset button, and modern automotive visual theme, with three pending feature requests."
+}

@@ -1,0 +1,7 @@
+{
+  "frontend/src/App.tsx": "Main application component that displays the car ride tracker with live seconds counter, editable heading, and log button with toast notifications.",
+  "frontend/src/components/EditableHeading.tsx": "Reusable component for inline editing of the heading text with save/cancel actions and keyboard shortcuts.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for fetching heading and elapsed time, and mutations for editing heading and logging rides.",
+  "frontend/src/index.css": "Global styles with automotive-inspired OKLCH color system featuring steel gray, charcoal, and vibrant orange accents for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom font families, extended border radius utilities, and enhanced shadow definitions."
+}

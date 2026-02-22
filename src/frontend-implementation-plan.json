@@ -1,0 +1,100 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Car Ride Tracker Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Display a live counter showing elapsed seconds since the last car ride",
+      "acceptanceCriteria": [
+        "Counter displays seconds in a clear, readable format",
+        "Counter updates in real-time (every second)",
+        "Counter persists across page refreshes",
+        "Counter shows accurate elapsed time from the last recorded timestamp"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add state management and timer logic to fetch elapsed time from backend using getElapsedTime(), calculate current elapsed seconds, and update the counter every second using setInterval. Display the counter prominently in the UI."
+        },
+        {
+          "path": "frontend/src/hooks/useElapsedTime.ts",
+          "operation": "create",
+          "description": "Create a custom hook that fetches the initial elapsed time from the backend, manages the interval-based counter update logic, and returns the current elapsed seconds for display."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement an editable heading that users can customize",
+      "acceptanceCriteria": [
+        "Heading is editable inline or through a clear interaction",
+        "Custom heading text persists across sessions",
+        "Heading supports reasonable text length (at least 50 characters)",
+        "Default heading text is provided on first load"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add state for the heading text, fetch initial heading from backend using getHeading() on mount, and implement inline editing UI that calls editHeading() when the user saves their changes."
+        },
+        {
+          "path": "frontend/src/components/EditableHeading.tsx",
+          "operation": "create",
+          "description": "Create a reusable component that displays the heading text and allows inline editing. On blur or save action, call the editHeading backend method to persist the change. Support text input up to at least 50 characters."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Add a log button that resets the timer to zero seconds",
+      "acceptanceCriteria": [
+        "Button is clearly labeled and prominently displayed",
+        "Clicking the button resets the timer to 0 seconds",
+        "Reset timestamp is persisted to backend storage",
+        "Counter immediately begins counting from zero after reset"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add a log button to the UI that calls the backend log() method when clicked. After the backend call completes, reset the local counter state to 0 and restart the interval timer to begin counting from zero immediately."
+        },
+        {
+          "path": "frontend/src/components/LogButton.tsx",
+          "operation": "create",
+          "description": "Create a reusable button component with clear labeling (e.g., 'Log Ride') that triggers the log action. Handle loading states during the backend call and provide visual feedback on success."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Design a creative, coherent visual theme with distinctive colors, typography, and layout",
+      "acceptanceCriteria": [
+        "Visual design uses a cohesive color palette (avoid generic blue/purple)",
+        "Typography choices enhance readability and match the app's purpose",
+        "Layout presents the timer, heading, and button in a clear, aesthetically pleasing arrangement",
+        "Design feels polished and intentional throughout the interface"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define a cohesive color palette with distinctive colors (e.g., automotive-inspired tones such as charcoal, steel gray, vibrant orange or red accents). Set typography choices that enhance readability and convey a modern car tracking aesthetic using custom fonts or font stacks."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend the Tailwind theme with custom colors matching the chosen palette, custom font families, and spacing utilities to support the layout design. Ensure the configuration aligns with the modern car tracking aesthetic."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Structure the layout to present the editable heading, live counter, and log button in a clear, visually pleasing arrangement. Use Tailwind classes and custom styling to create a polished, intentional design that reflects the automotive theme."
+        }
+      ]
+    }
+  ]
+}

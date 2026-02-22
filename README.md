@@ -1,2 +1,3 @@
-# car-ride-tracker
-Exported from Caffeine project: Car Ride Tracker
+## Car Ride Tracker
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`
